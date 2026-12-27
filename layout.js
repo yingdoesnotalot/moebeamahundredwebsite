@@ -144,17 +144,16 @@ const sidebarEl1 = `
                 <div id="projects" class="box" style="margin-bottom: 10px;">
                         <h2>PROJECTS</h2>
                         <p>Mini preview of some of my projects!</p>
-                        <li><a href="https://github.com/ccceno/moebeamahundredwebsite">This website</a></li>
+                        <li><a href="https://github.com/yingdoesnotalot/moebeamahundredwebsite">This website</a></li>
                         <li><a href="https://github.com/waterprisem/ant_game">Previous hackathon game</a></li>
                         <p>Still interested? Let's check out my projects page here! <a href="projects.html">Click me!</a></p>
                         <img src="https://azs-graphics-n-things.neocities.org/blinkies/777-kudos.gif">
                     </div>
                 <div id="contact" class="box">
                         <h1>CONNECT /W ME</h1>
-                        <p>Main / Work Gmail: ying.magie@gmail.com</p>
-                         <p>Business Email: cenozonee@gmail.com</p>
-                        <p>LinkedIn: <a href="https://www.linkedin.com/in/ying-ying-zhang-5093aa311/" target="_blank">Click me!</a> </p>
-                        <p>Github: <a href="https://github.com/ccceno" target="_blank">Click me!</a> @ccceno </p>
+                        <p>Gmail: ying.magie@gmail.com</p>
+                        <p>LinkedIn: <a href="https://www.linkedin.com/in/ying-zhang-5093aa311" target="_blank">Click me!</a> </p>
+                        <p>Github: <a href="https://github.com/yingdoesnotalot" target="_blank">Click me!</a> @yingdoesnotalot </p>
                         <p>Discord: @seeleeeeee. </p>
                         <img src="https://petrapixel.neocities.org/assets/img/blinkies/userboxes/drew-gooden.png" width="180px" height="45px">
                         <img src="https://file.garden/aYO424ZX-UqGSAzg/Blinkies/bbb9e0eabd285d0d94682f91f41307e49997f056.gifv" width="180px" height="30px">
@@ -166,6 +165,6 @@ const sidebarEl1 = `
 
 const footerEl = `
         <footer id="footer" style="margin-top: 10px;">
-            <p>© 2026 cenozone</p>
+            <p>© 2026 ying</p>
         </footer>
 `;
