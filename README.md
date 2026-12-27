@@ -3,7 +3,7 @@ An attempt at making a moe personal website to store personal projects and acts 
 
 ![website preview](preview-2026-08-08.png)
 
-**try it**: https://ccceno.github.io/moebeamahundredwebsite/
+**try it**: [https://ccceno.github.io/moebeamahundredwebsite/](https://github.com/yingdoesnotalot/moebeamahundredwebsite.git)
 
 features:
 + home page + guestbook page with a consistent layout
