@@ -1,7 +1,7 @@
 # moebeamahundredwebsite
 An attempt at making a moe personal website to store personal projects and acts as a web portfolio
 
-![website preview](preview-2026-08-08.png)
+![website preview](preview.png)
 
 **try it**:[ [https://ccceno.github.io/moebeamahundredwebsite/](https://github.com/yingdoesnotalot/moebeamahundredwebsite.git)](https://yingdoesnotalot.github.io/moebeamahundredwebsite/)
 
